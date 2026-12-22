@@ -66,6 +66,6 @@ This is a small sample covering about one month, so the results are observations
 
 ## Get the workbook
 
-[Download the Excel workbook](./cofee%20shop%20sales.xlsx)
+[Download the Excel workbook](./coffee_shop_dashboard.xlsx)
 
-*Workbook worksheets include `Dashboard`, `data`, and `Calc`.*
+*Workbook worksheets include `Dashboard`, `data`, `Calc`, and supporting pivot tables.*
